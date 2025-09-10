@@ -1,0 +1,12 @@
+{
+  "db": {
+    "user": "postgres",
+    "host": "localhost",
+    "database": "taskdb",
+    "password": "postgres",
+    "port": 5432
+  },
+  "server": {
+    "port": 3000
+  }
+}
